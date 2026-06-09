@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stackly</title>
+    <link rel="icon" type="image/png" href="./images/favicon.png" />
+    <!-- Styles -->
+    <link rel="stylesheet" href="./css/fontawesome.min.css" />
+    <link rel="stylesheet" href="./css/default.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>   
+  <body>
+    <!-- Header Section -->
+    <section class="header">
+      <div class="logo">
+    <a href="index.html">
+        <img src="images/img2.webp" alt="Stackly Logo">
+    </a>
+</div>
+
+      <form action="" class="searchForm">
+        <input
+          type="search"
+          name="search"
+          id="search"
+          class="searchBox"
+          placeholder="Search here..."
+        />
+        <label for="search" class="searchPointer"
+          ><i class="fas fa-search icon"></i
+        ></label>
+      </form>
+      <div class="mobileMenuHandler">
+        <i class="fas fa-bars icon"></i>
+      </div>
+    </section>
+    <!-- End: Header Section -->
+    <!-- Navbar Section -->
+    <section class="navbar" id="navbar">
+      <nav class="navbarContainer">
+        <a class="navLink active" href="#home">home</a>
+        <a class="navLink" href="#banner">offer</a>
+        <a class="navLink" href="#category">shop</a>
+        <a class="navLink" href="#deal">deal</a>
+        <a class="navLink" href="#product">product</a>
+        <a class="navLink" href="#contact">contact</a>
+      </nav>
+      <div class="iconContainer">
+        <a href="404.html" class="iconLink" title="Shopping Cart">
+          <i class="fa fas fa-shopping-cart icon"></i>
+        </a>
+        <a href="404.html" class="iconLink" title="My Favorite">
+          <i class="fas fa-heart icon"></i>
+        </a>
+        <a href="Login.html" class="iconLink" title="User Login">
+          <i class="fas fa-user-circle icon"></i>
+        </a>
+      </div>
+    </section>
+    <!-- End: Navbar Section -->
+    <!-- Home Section -->
+    <section id="home" class="home">
+      <div class="container">
+        <figure class="figure">
+          <img class="img" src="./images/home-img.png" alt="home-img" />
+        </figure>
+        <article class="content">
+          <small class="subTitle">Fresh & Organic</small>
+          <h2 class="title">Your daily needy products</h2>
+          <a href="#" class="btn">Get Started</a>
+        </article>
+      </div>
+    </section>
+    <!-- End Home Section -->
+
+    <!-- Banner Section -->
+
+    <section id="banner" class="banner">
+      <div class="container">
+        <div class="box">
+          <figure class="figure">
+            <img src="./images/banner-1.jpg" alt="banner" class="img" />
+          </figure>
+          <div class="content">
+            <h3 class="title">Special offer</h3>
+            <h4 class="subTitle">Upto 45% off</h4>
+            <a href="#" class="btn">Checkout</a>
+          </div>
+        </div>
+        <div class="box">
+          <figure class="figure">
+            <img src="./images/banner-2.jpg" alt="banner" class="img" />
+          </figure>
+          <div class="content">
+            <h3 class="title">Limited offer</h3>
+            <h4 class="subTitle">Upto 45% off</h4>
+            <a href="#" class="btn">Checkout</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End: Banner Section -->
+    <!-- Category Section -->
+
+    <section id="category" class="category">
+      <h2 class="sectionTitle">Shop By <span>Category</span></h2>
+      <div class="container">
+        <div class="box">
+          <div class="content">
+            <h3 class="title">Vegetables</h3>
+            <h4 class="subTitle">Upto 27.5% off</h4>
+          </div>
+          <figure class="figure">
+            <img src="./images/category-1.png" alt="banner" class="img" />
+          </figure>
+          <a href="#" class="btn">Shop Now</a>
+        </div>
+        <div class="box">
+          <div class="content">
+            <h3 class="title">Juice</h3>
+            <h4 class="subTitle">Upto 50% off</h4>
+          </div>
+          <figure class="figure">
+            <img src="./images/category-2.png" alt="banner" class="img" />
+          </figure>
+          <a href="#" class="btn">Shop Now</a>
+        </div>
+        <div class="box">
+          <div class="content">
+            <h3 class="title">Meat</h3>
+            <h4 class="subTitle">Upto 35% off</h4>
+          </div>
+          <figure class="figure">
+            <img src="./images/category-3.png" alt="banner" class="img" />
+          </figure>
+          <a href="#" class="btn">Shop Now</a>
+        </div>
+        <div class="box">
+          <div class="content">
+            <h3 class="title">Fruits</h3>
+            <h4 class="subTitle">Upto 40% off</h4>
+          </div>
+          <figure class="figure">
+            <img src="./images/category-4.png" alt="banner" class="img" />
+          </figure>
+          <a href="#" class="btn">Shop Now</a>
+        </div>
+      </div>
+    </section>
+    
+    <!-- End: Category Section -->
+
+    <!-- Deal Of The Day Section -->
+    <section class="deal" id="deal">
+      <div class="container">
+        <h2 class="title">Deal of the day</h2>
+
+        <p class="dealInfo">
+          Discover a smarter way to shop for groceries with unbeatable prices, farm-fresh products, 
+          and fast delivery that saves you both time and money.
+        </p>
+        <div class="boxContainer">
+          <div class="box">
+            <span class="counter" id="days"> 00 </span>
+            <span class="boxTitle">Days</span>
+          </div>
+          <div class="box">
+            <span class="counter" id="hours"> 00 </span>
+            <span class="boxTitle">Hours</span>
+          </div>
+          <div class="box">
+            <span class="counter" id="minutes"> 00 </span>
+            <span class="boxTitle">Minutes</span>
+          </div>
+          <div class="box">
+            <span class="counter" id="seconds"> 00 </span>
+            <span class="boxTitle">Seconds</span>
+          </div>
+        </div>
+        <a href="#" class="btn">Check The Deal</a>
+      </div>
+    </section>
+
+    <!-- End: Deal Of The Day Section -->
+    <!--  Product Section -->
+
+    <section id="product" class="product">
+      <h2 class="sectionTitle">Latest <span>products</span></h2>
+      <div class="container">
+        <div class="box">
+          <h3 class="discount">-23.5%</h3>
+          <div class="icons">
+            <i class="fas fa-heart icon"></i>
+            <i class="fas fa-share icon"></i>
+            <i class="fas fa-eye icon"></i>
+          </div>
+          <figure class="figure">
+            <img src="./images/product-4.png" alt="product-1" class="img" />
+          </figure>
+          <h2 class="title">Natural Milk</h2>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">
+            <span class="present">100</span
+            ><span class="previous">150</span>
+          </div>
+
+          <button type="button" class="btn">Add To Cart</button>
+        </div>
+        <!-- /.box -->
+        <div class="box">
+          <h3 class="discount">-17.5%</h3>
+          <div class="icons">
+            <i class="fas fa-heart icon"></i>
+            <i class="fas fa-share icon"></i>
+            <i class="fas fa-eye icon"></i>
+          </div>
+          <figure class="figure">
+            <img src="./images/product-5.png" alt="product-1" class="img" />
+          </figure>
+          <h2 class="title">Grapes</h2>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">
+            <span class="present">100</span
+            ><span class="previous">150</span>
+          </div>
+
+          <button type="button" class="btn">Add To Cart</button>
+        </div>
+        <!-- /.box -->
+        <div class="box">
+          <h3 class="discount">-18.5%</h3>
+          <div class="icons">
+            <i class="fas fa-heart icon"></i>
+            <i class="fas fa-share icon"></i>
+            <i class="fas fa-eye icon"></i>
+          </div>
+          <figure class="figure">
+            <img src="./images/product-6.png" alt="product-1" class="img" />
+          </figure>
+          <h2 class="title">Organic Nut</h2>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">
+            <span class="present">150</span
+            ><span class="previous">200</span>
+          </div>
+
+          <button type="button" class="btn">Add To Cart</button>
+        </div>
+        <!-- /.box -->
+        <div class="box">
+          <h3 class="discount">-13.5%</h3>
+          <div class="icons">
+            <i class="fas fa-heart icon"></i>
+            <i class="fas fa-share icon"></i>
+            <i class="fas fa-eye icon"></i>
+          </div>
+          <figure class="figure">
+            <img src="./images/product-7.png" alt="product-1" class="img" />
+          </figure>
+          <h2 class="title">Apple</h2>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">
+            <span class="present">100</span
+            ><span class="previous">150</span>
+          </div>
+
+          <button type="button" class="btn">Add To Cart</button>
+        </div>
+        <!-- /.box -->
+        <div class="box">
+          <h3 class="discount">-10.5%</h3>
+          <div class="icons">
+            <i class="fas fa-heart icon"></i>
+            <i class="fas fa-share icon"></i>
+            <i class="fas fa-eye icon"></i>
+          </div>
+          <figure class="figure">
+            <img src="./images/product-2.png" alt="product-1" class="img" />
+          </figure>
+          <h2 class="title">Tomato</h2>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">
+            <span class="present">100</span
+            ><span class="previous">150</span>
+          </div>
+
+          <button type="button" class="btn">Add To Cart</button>
+        </div>
+        <!-- /.box -->
+        <div class="box">
+          <h3 class="discount">-30.5%</h3>
+          <div class="icons">
+            <i class="fas fa-heart icon"></i>
+            <i class="fas fa-share icon"></i>
+            <i class="fas fa-eye icon"></i>
+          </div>
+          <figure class="figure">
+            <img src="./images/product-9.png" alt="product-1" class="img" />
+          </figure>
+          <h2 class="title">Carrot</h2>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">
+            <span class="present">100</span
+            ><span class="previous">150</span>
+          </div>
+
+          <button type="button" class="btn">Add To Cart</button>
+        </div>
+        <!-- /.box -->
+      </div>
+      <!-- /.container -->
+    </section>
+    <!-- /.product -->
+
+    <!-- Contact us -->
+
+    <section class="contact" id="contact">
+      <h2 class="sectionTitle">Contact <span>Us</span></h2>
+      <form method="post" class="form" action="./">
+        <input
+          type="text"
+          id="name"
+          name="name"
+          class="input"
+          placeholder="Full Name"
+        />
+        <input
+          type="text"
+          id="email"
+          name="email"
+          class="input"
+          placeholder="Email"
+        />
+        <input
+          type="number"
+          id="mobile"
+          name="mobile"
+          class="input"
+          placeholder="Phone Number"
+        />
+        <input
+          type="text"
+          id="subject"
+          name="subject"
+          class="input"
+          placeholder="Subject"
+        />
+        <textarea
+          id="message"
+          name="message"
+          class="input"
+          placeholder="Let us know, what's on your mind!"
+        ></textarea>
+        <div class="submit">
+          <input type="submit" value="Send Message" class="btn" />
+          <input type="reset" value="Reset" class="btn" />
+        </div>
+      </form>
+    </section>
+    <!-- End: Contact us -->
+
+    <!-- Footer section -->
+
+    <section class="footer" id="footer">
+      <div class="container">
+        <div class="box">
+          <h3 class="title">
+            <i class="fas fa-shopping-bag icon"></i>
+            Grocery
+          </h3>
+          <div class="boxContent">
+            <p class="info">
+             Discover a smarter way to shop for groceries with unbeatable prices, 
+             farm-fresh products, and fast delivery that saves you both time and money.
+            </p>
+            <nav class="links social">
+              <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+<a href="404.html"><i class="fab fa-twitter"></i></a>
+<a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+<a href="404.html"><i class="fab fa-instagram"></i></a>
+            </nav>
+          </div>
+        </div>
+        <!-- /.box -->
+        <div class="box">
+          <h3 class="title">Latest <span>Products</span></h3>
+          <div class="boxContent">
+            <nav class="links">
+              <a href="404.html">Organic Apple</a>
+              <a href="404.html">Pure Milk</a>
+              <a href="404.html">Lemon Juice</a>
+              <a href="404.html">Fresh Nut</a>
+            </nav>
+          </div>
+        </div>
+        <!-- /.box -->
+        <div class="box">
+          <h3 class="title">Quick <span> Links</span></h3>
+          <div class="boxContent">
+            <nav class="links">
+              <li><a href="404.html">Contact</a></li>
+<li><a href="404.html">Product</a></li>
+<li><a href="404.html">Deal</a></li>
+            </nav>
+          </div>
+        </div>
+        <!-- /.box -->
+
+        <!-- Subscribe Section -->
+<div class="box">
+  <h3 class="title">Subscribe <span>Newsletter</span></h3>
+  <div class="boxContent">
+    <p class="info">
+      Subscribe to our newsletter and get the latest updates on fresh products,
+      exclusive offers, seasonal discounts, and grocery shopping tips delivered
+      directly to your inbox.
+    </p>
+
+    <form class="subscribe-form">
+      <input
+        type="email"
+        placeholder="Enter your email address"
+        class="subscribe-input"
+        required
+      />
+      <button type="submit" class="subscribe-btn">
+        Subscribe
+      </button>
+    </form>
+  </div>
+</div>
+
+    <!-- /.footer -->
+    <!-- End: Footer section -->
+
+    <!-- Goto Top section -->
+    <section class="gotoTop" id="gotoTop">
+      <i class="fas fa-arrow-up icon" title="Goto Top"></i>
+    </section>
+    <!-- End: Goto Top section -->
+    <!-- Scripts  -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>
